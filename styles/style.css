@@ -1,0 +1,128 @@
+.inter-regular {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.noto-serif-regular {
+    font-family: "Noto Serif", serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+header {
+    max-width: 1140px;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+
+.color-1 {
+    color: rgba(37, 36, 50, 1);
+}
+
+.color-2 {
+    color: rgba(0, 0, 0, 1)
+}
+
+.color-3 {
+    color: rgba(137, 135, 161, 1)
+}
+
+.orange {
+    color: rgba(233, 90, 8, 1);
+}
+
+/* all nav */
+nav {
+    margin-bottom: 200px;
+}
+
+.nav-list li {
+    list-style: none;
+}
+
+nav li a {
+    text-decoration: none;
+}
+
+.nav-list {
+    display: flex;
+    gap: 48px;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.cart-icon{
+    vertical-align: middle;
+}
+
+/* banner */
+.banner-title {
+    font-weight: 700;
+    font-size: 65px;
+    margin-bottom: 0;
+}
+
+.banner-text {
+    font-weight: 400;
+    font-size: 22px;
+    color: rgba(0, 0, 0, 0.5);
+    margin-top: 0;
+}
+
+.banner-container {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 40px;
+}
+
+/* media query */
+@media screen and (max-width:576px) {
+    nav li a {
+        display: none;
+    }
+
+    nav li:last-child a {
+        display: inline;
+    }
+
+    .nav-logo {
+        width: 120px;
+    }
+
+    nav {
+        margin-bottom: 28px;
+    }
+    .nav-list{
+        gap: 0;
+    }
+
+    .banner-container {
+        flex-direction: column;
+    }
+
+    .banner-image img {
+        width: 100%;
+        height: auto;
+        
+    }
+
+    .banner-title {
+        font-size: 24px;
+    }
+
+    .banner-text {
+        font-size: 14px;
+    }
+    .banner-details{
+        padding: 5px;
+    }
+
+
+}
